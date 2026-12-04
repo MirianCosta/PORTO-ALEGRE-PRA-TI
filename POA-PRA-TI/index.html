@@ -9,13 +9,29 @@
  </head>
 <header>
    <div id="Logo">
-    <img src="IMG/Logotipo .png" alt="Logo do Header">
+    <img src="IMG/Logotipo .png" alt="Logo do Header" height="100px" width="150px">
    </div>
+   <nav>
+     <ul>
         <li><a href="index3.html"> Evento 2 </a></li>
         <li><a href="index2.html"> Evento 1</a></li>
-        <li><a href="index.html"> Formulário </a></li>  
+        <li><a href="index.html"> Formulário </a></li> 
+    </ul>
+    </nav> 
 </header> 
  <body>
+    <form name="cadastro" id="cadastro" action="index.html" method="get">
+        <legend>Descubra um local perfeito para você!</legend>
+      <p>Quanto dinheiro está disposta(o) a gastar para lazer?</p>
+      <input type="radio" id="Mais de R$ 300" name="dinheiro" value="Evento 1">
+      <label for="Mais de R$ 300">Mais de R$ 300</label><br>
+      <input type="radio" id="Coragem" name="qualidade" value="soldado">
+      <label for="Coragem">Coragem</label><br>
+      <input type="radio" id="Liderança" name="qualidade" value="rainha">
+      <label for="Liderança">Liderança</label><br>
+      <input type="radio" id="Racionalidade" name="qualidade" value="guerreiro">
+      <label for="Racionalidade">Racionalidade</label><br>
+    </form>
   <script src="JS/script.js"></script>
  </body>
 </html>
