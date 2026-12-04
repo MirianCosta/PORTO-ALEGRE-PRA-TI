@@ -48,3 +48,63 @@
       cursor: cell;
       font-style: italic;
    }
+   body{
+    background-color: #cfff91;
+    color: #0e0064;
+   }
+     /* Footer */
+   footer {
+      /*margin-top: 200px;*/
+      background-color: #0e0064;
+      outline-color: #cfff91;
+      padding: 40px;
+      display: flex;
+      justify-content: space-between;
+   }
+   /* COLUNAS*/
+   .footer-coluna {
+      flex: 1;
+      padding: 0 20px;
+      border-right: 1px solid #cfff91;
+   }
+   /* REMOVE A LINHA DA ÚLTIMA COLUNA*/
+   .footer-coluna:last-child {
+      border-right: none;
+   }
+   /* TÍTULOS */
+   .footer-coluna h3 {
+      margin-bottom: 15px;
+      color: #cfff91;
+   }
+   /* PARÁGRAFOS */
+   .footer-coluna p {
+      margin-bottom: 10px;
+      color: #cfff91;
+   }
+   /* LISTA */
+   .footer-coluna ul {
+      list-style: none;
+      padding: 0;
+   }
+   .footer-coluna li {
+      margin-bottom: 10px;
+   }
+   .footer-coluna a {
+      color: #cfff91;
+      text-decoration: none;
+   }
+   .footer-coluna a:hover {
+      color: #cfff91;
+   }
+      /* REDES SOCIAIS */
+      .redes {
+         display: flex;
+         gap: 15px;
+      }
+      .redes i {
+         font-size: 30px;
+         color: #cfff91;
+      }
+      .redes i:hover {
+         color: #ee0021;
+      }
