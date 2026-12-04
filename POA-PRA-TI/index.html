@@ -1,85 +1,203 @@
+
 <!DOCTYPE html>
-<html lang="pt-BR" dir="ltr">
- <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> POA-PRA-TI</title>
-  <link rel="stylesheet" href="CSS/style.css">
- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
- </head>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POA PRA TI</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
 <header>
-   <div id="Logo">
-    <img src="IMG/Logotipo .png" alt="Logo do Header" height="100px" width="150px">
-   </div>
-   <nav>
-     <ul>
-        <li><a href="index.html"> Formulário </a></li>
-        <li><a href="index2.html"> Evento 1</a></li>
-        <li><a href="index3.html"> Evento 2 </a></li> 
-    </ul>
-    </nav> 
-</header> 
- <body>
-  <hr>
-    <form name="cadastro" id="cadastro" action="index.html" method="get">
-        <legend>Descubra um local perfeito para você!</legend>
-      <p>Quanto dinheiro está disposta(o) a gastar para lazer?</p>
-      <input type="radio" id="Mais de R$ 300,00" name="dinheiro" value="Evento 1">
-      <label for="Mais de R$ 300">Mais de R$ 300</label><br>
-      <input type="radio" id="Menos de R$ 300,00" name="dinheiro" value="Evento 2">
-      <label for="Menos de R$ 300,00">Menos de R$ 300,00</label><br>
-      <p>Informe sua idade aproximadamente.</p>
-      <input type="radio" id="Mais de 70 anos." name="idade" value="Evento 1">
-      <label for="Mais de 70 anos">Mais de 70 anos</label><br>
-      <input type="radio" id="Menos de 70 anos." name="idade" value="Evento 2">
-      <label for="Menos de 70 anos">Mais de 70 anos</label><br>
-      <p>Identifique a opção de seu maior interesse.</p>
-      <input type="radio" id="Tenho interesse em música e em passar um tempo só para mim." name="interesse" value="Evento 1">
-      <label for="Tenho interesse em música e em passar um tempo só para mim.">Tenho interesse em música e em passar um tempo só para mim.</label><br>
-      <input type="radio" id="Tenho interesse em uma atividade comemorativa que envolva a família." name="interesse" value="Evento 2">
-      <label for="Tenho interesse em uma atividade comemorativa que envolva a família">Tenho interesse em uma atividade comemorativa que envolva a família</label><br>
-      <p>Qual período do dia é melhor para realizar suas atividades de lazer?</p>
-      <input type="radio" id="Somente durante a tarde." name="dia" value="Evento 1">
-      <label for="Somente durante a tarde.">Somente durante a tarde</label><br>
-      <input type="radio" id="Ampla flexibilidade, mas preferência pela manhã." name="dia" value="Evento 2">
-      <label for="Ampla flexibilidade, mas preferência pela manhã.">Ampla flexibilidade, mas preferência pela manhã.</label><br>
-      <button type="submit" name="cadastrar" id="cadastrar" value="Descubra seu local de lazer!">Descubra seu local de lazer!</button>
-    </form>
-   <img src="IMG/Evento1.png"><br>
-   <p>Candlelight las cuatro estaciones de vivaldi</p><br>
-   <img src="IMG/Evento2.png" width="400px" height="500px"><br>
-   <p>Natal Alegre 2026</p><br>
-  <script src="JS/script.js"></script>
- </body>
- <footer>
+    <div id="Logo">
+        <img src="IMG/Logotipo .png" alt="Logo POA PRA TI">
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Formulário</a></li>
+            <li><a href="index2.html">Evento 1</a></li>
+            <li><a href="index3.html">Evento 2</a></li>
+        </ul>
+    </nav>
+
+    <button id="aumentarFonte" type="button" aria-pressed="false">
+        <i class="fa-solid fa-text-height"></i>
+        Aumentar letra
+    </button>
+</header>
+
+<main>
+
+    <!-- BARRA DE PESQUISA -->
+    <section class="pesquisa">
+        <h2>Encontre uma atividade de lazer!</h2>
+
+        <div class="campo-pesquisa">
+            <input
+                type="search"
+                id="pesquisar"
+                placeholder="Digite um local da sua preferência."
+                aria-label="Pesquisar local ou evento"
+            >
+
+            <button type="button" id="btnPesquisar" aria-label="Pesquisar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <p id="mensagemPesquisa" aria-live="polite"></p>
+    </section>
+
+    <!-- FORMULÁRIO -->
+    <section class="area-formulario">
+
+        <form id="cadastro">
+
+            <fieldset>
+                <legend>Descubra um local perfeito para você!</legend>
+
+                <div class="pergunta">
+                    <p>1. Quanto dinheiro está disposta(o) a gastar para lazer?</p>
+
+                    <label>
+                        <input type="radio" name="dinheiro" value="Evento 1" required>
+                        Mais de R$ 300,00
+                    </label>
+
+                    <label>
+                        <input type="radio" name="dinheiro" value="Evento 2">
+                        Menos de R$ 300,00
+                    </label>
+                </div>
+
+                <div class="pergunta">
+                    <p>2. Informe sua idade aproximadamente.</p>
+
+                    <label>
+                        <input type="radio" name="idade" value="Evento 1" required>
+                        Mais de 70 anos
+                    </label>
+
+                    <label>
+                        <input type="radio" name="idade" value="Evento 2">
+                        Menos de 70 anos
+                    </label>
+                </div>
+
+                <div class="pergunta">
+                    <p>3. Identifique a opção de seu maior interesse.</p>
+
+                    <label>
+                        <input type="radio" name="interesse" value="Evento 1" required>
+                        Tenho interesse em música e em passar um tempo só para mim.
+                    </label>
+
+                    <label>
+                        <input type="radio" name="interesse" value="Evento 2">
+                        Tenho interesse em uma atividade comemorativa que envolva a família.
+                    </label>
+                </div>
+
+                <div class="pergunta">
+                    <p>4. Qual período do dia é melhor para realizar suas atividades de lazer?</p>
+
+                    <label>
+                        <input type="radio" name="dia" value="Evento 1" required>
+                        Somente durante a tarde.
+                    </label>
+
+                    <label>
+                        <input type="radio" name="dia" value="Evento 2">
+                        Ampla flexibilidade, mas preferência pela manhã.
+                    </label>
+                </div>
+
+                <button type="submit" id="cadastrar">
+                    Descubra seu local de lazer!
+                </button>
+
+            </fieldset>
+        </form>
+
+    </section>
+
+    <!-- RESULTADO DO FORMULÁRIO -->
+    <section id="resultado" aria-live="polite" hidden>
+        <h2>Seu resultado!</h2>
+        <p id="textoResultado"></p>
+
+        <div id="eventosResultado"></div>
+
+        <button type="button" id="refazer">
+            Refazer o formulário
+        </button>
+    </section>
+
+    <!-- EVENTOS DISPONÍVEIS -->
+    <section class="eventos-disponiveis" id="listaEventos">
+
+        <h2>Conheça nossas sugestões de lazer</h2>
+
+        <div class="eventos-container">
+
+            <article class="evento-card">
+                <img src="IMG/Evento1.png" alt="Concerto Candlelight das quatro estações de Vivaldi">
+
+                <h3>Candlelight: As Quatro Estações de Vivaldi</h3>
+
+                <p>Um concerto musical à luz de velas, com quarteto de cordas.</p>
+
+                <a href="index2.html">Conheça o evento</a>
+            </article>
+
+            <article class="evento-card">
+                <img src="IMG/Evento2.png" alt="Evento Natal Alegre 2026">
+
+                <h3>Natal Alegre 2026</h3>
+
+                <p>Uma programação natalina com atrações para toda a família.</p>
+
+                <a href="index3.html">Conheça o evento</a>
+            </article>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
     <div class="footer-coluna">
-      <h3> POA PRA TI </h3>
-      <p> Mírian do Carmo oliveira da Costa</p>
+        <h3>POA PRA TI</h3>
+        <p>Projeto de atividades de lazer em Porto Alegre.</p>
     </div>
-    <div class="footer coluna">
-      <h3> Links </h3>
-      <ul>
-        <li><a href="index.html"> Formulário</a></li>
-        <li><a href="index2.html"> Evento 1 </a></li>
-        <li><a href="index3.html"> Evento 2</a></li>           
-      </ul>
-    </div>
+
     <div class="footer-coluna">
-      <h3> Redes Sociais</h3>
-      <div class="redes">
-        <a href="#">
-          <i class="fa-brands fa-instagram"></i>
-        </a>
-        <a href="#">
-          <i class="fa-brands fa-facebook"></i>
-        </a>
-        <a href="#">
-          <i class="fa-brands fa-youtube"></i>
-        </a>
-        <a href="#">
-          <i class="fa-brands fa-linkedin"></i>
-        </a>
-      </div>
+        <h3>Links</h3>
+        <ul>
+            <li><a href="index.html">Formulário</a></li>
+            <li><a href="index2.html">Evento 1</a></li>
+            <li><a href="index3.html">Evento 2</a></li>
+        </ul>
     </div>
-  </footer>
+
+    <div class="footer-coluna">
+        <h3>Redes Sociais</h3>
+
+        <div class="redes">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+    </div>
+</footer>
+
+<script src="JS/script.js"></script>
+
+</body>
 </html>
