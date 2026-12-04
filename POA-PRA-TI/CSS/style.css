@@ -1,0 +1,50 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+   }
+   html,body {
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      font-size: 1.1em;
+   }
+   header {
+    background-color: #cfff91;
+    padding: 20px;
+    margin-bottom: 0px;
+    justify-content: center;
+   }
+      nav{
+    /*background-color: #7FFFD4;*/
+    width: 80%;
+    height: 10px;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+   }
+   nav ul {
+      list-style: none;
+      display: flex;
+      background-color: #00000000;
+   }
+   nav ul li{
+     margin: 5px; 
+     padding: 10px;
+     background-color: #00000000;
+   }
+   nav a{
+      text-decoration:none;
+      color: #ee0021;
+      padding: 5px;
+      background-color:#0e0064;
+      font-size: 17px;
+      font-weight: bold;
+      border-radius: 5px;
+      font-family: 'Times New Roman', Times, serif;
+   }
+   nav a:hover {
+      background-color: #cfff91;
+      color: #0e0064;
+     /* border: 1px rgb(32,198, 204) solid;*/
+      cursor: cell;
+      font-style: italic;
+   }
